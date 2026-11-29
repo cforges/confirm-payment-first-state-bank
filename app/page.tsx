@@ -37,7 +37,7 @@ export default function Page() {
   return (
     <main className="payment-page">
       <header className="topbar">
-        <a className="wordmark" href="#top" aria-label="Clearline home">
+        <a className="wordmark" href="#top" aria-label="Payment notification">
           <span className="brand-mark" aria-hidden="true"><span /></span>
           <span>Payment notice</span>
         </a>
