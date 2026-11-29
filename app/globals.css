@@ -129,3 +129,31 @@ h2 { margin: 0; color: #20334c; font-size: 17px; font-weight: 650; letter-spacin
   .page-footer { padding: 15px 20px; flex-direction: column; align-items: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+.demo-label { display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px; border: 1px solid #dce8dd; border-radius: 20px; background: #f2f8f2; color: #4f7456; font-size: 10px; font-weight: 700; letter-spacing: .25px; }
+.review-entry-card, .demo-details-card, .acknowledgement-card { animation: reveal .24s ease both; }
+.entry-title { margin-top: 7px; }
+.review-entry-card .verification-lead { margin: 10px 0 18px; }
+.illustrative-tag { display: inline-flex; align-items: center; padding: 4px 7px; border-radius: 20px; background: #f2f6f2; color: #617b61; font-size: 9px; font-weight: 650; white-space: nowrap; }
+.unverified-label { color: #8b6927; }
+.review-checkbox-row { display: flex; align-items: flex-start; gap: 10px; margin: 17px 0 0; padding: 13px 12px; border: 1px solid #e8edf2; border-radius: 10px; background: #fafbfd; color: #485970; font-size: 12px; line-height: 1.5; cursor: pointer; }
+.review-checkbox-row input { width: 16px; height: 16px; flex: 0 0 16px; margin: 1px 0 0; accent-color: #315f43; }
+.review-button:disabled { background: #9aa8b8; box-shadow: none; cursor: not-allowed; transform: none; }
+.review-button:disabled:hover { background: #9aa8b8; }
+.acknowledgement-card { text-align: center; }
+.acknowledgement-icon { width: 48px; height: 48px; display: grid; place-items: center; margin: 0 auto 15px; border-radius: 50%; background: #eaf4eb; color: #3f7650; }
+.acknowledgement-card > .section-eyebrow { color: #5b7860; }
+.acknowledgement-title { margin-top: 8px; font-size: 22px; }
+.acknowledgement-copy { max-width: 420px; margin: 11px auto 18px; color: #68768a; font-size: 13px; line-height: 1.65; }
+.acknowledgement-summary { margin: 0; text-align: left; }
+.acknowledgement-summary > div { min-height: 42px; display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid #eff2f5; font-size: 12px; }
+.acknowledgement-summary dt { color: #788598; }
+.acknowledgement-summary dd { margin: 0; color: #283950; font-weight: 600; text-align: right; }
+.recorded-label { color: #3e7650; }
+.acknowledgement-card .safety-note { text-align: left; }
+@media (max-width: 520px) {
+  .demo-label { gap: 5px; padding: 6px 8px; font-size: 9px; }
+  .acknowledgement-card { padding: 20px 18px; }
+  .acknowledgement-title { font-size: 20px; }
+  .acknowledgement-summary > div { font-size: 11px; }
+}
