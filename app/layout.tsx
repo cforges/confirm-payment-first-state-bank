@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Payment notification | Demonstration',
+  title: 'Payment notification | Clearline',
   description: 'Review a reported payment notification and learn how to verify funds independently with your bank or payment provider.',
   generator: 'v0.app',
   icons: {
